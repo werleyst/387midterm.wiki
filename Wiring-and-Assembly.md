@@ -17,10 +17,10 @@
 
 ## Here is a fritzing schematic of the setup.
 
-![](https://drive.google.com/a/miamioh.edu/file/d/0B9vcSxXMAqZbd0ZVRm1QaUJRalk/view?usp=sharing)
+![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/gps.PNG)
 
 (The GPS shield looks different than the schematic suggests but it only has 4 needed connections)
 
 ## Here is what the result look like
 
-![](https://drive.google.com/a/miamioh.edu/file/d/0B9vcSxXMAqZbS05kLXRxQklLaTA/view?usp=sharing)
+![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213150.jpg)
