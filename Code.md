@@ -33,7 +33,7 @@ Finally, this code is run in a loop to update the GPS readings and output coordi
     lcd.print("Lon: "); 
     lcd.print(dgps.Lon(), 6);
 
-Here is the code in its entirety.
+Here is the code in its entirety. It can also be found [here](https://github.com/werleyst/387midterm/tree/master/source/gps)
 
 
     #include "string.h"
