@@ -11,6 +11,10 @@ The goal of this project is to build an embedded system to assist the Race Commi
 
 For the midterm, the system will display GPS coordinates, useful for setting up a properly sized course, placing course marks/buoys, and navigation. Specifically, the system built interfaces an Adruino Uno micro-controller with a Dexter Industries GPS Shield. The shield contains a SUP500F 10Hz GPS Receiver with embedded antenna. The GPS data is then displayed on a Arducam 1602 16x2 LCD Display so that it can be easily read by the Race Committee.
 
+Here is an image of the GPS coordinates being displayed on the LCD Screen.
+
+![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213219.jpg)
+
 ## Contents
 * [Background](https://github.com/werleyst/387midterm/wiki/Background)
 * [Materials](https://github.com/werleyst/387midterm/wiki/Materials)
