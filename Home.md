@@ -1,4 +1,4 @@
-# Welcome to the Sailing Race Committee GPS Tool Wiki
+``# Welcome to the Sailing Race Committee GPS Tool Wiki
 Created By Sam Werley
 
 ![GPS Chip on Arduino Uno](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2015/07/Arduino_GPS_Shield-on_Leonardo.jpg)
@@ -12,7 +12,7 @@ The goal of this project is to build an embedded system to assist the Race Commi
 For the midterm, the system will display GPS coordinates, useful for setting up a properly sized course, placing course marks/buoys, and navigation. Specifically, the system built interfaces an Adruino Uno micro-controller with a Dexter Industries GPS Shield. The shield contains a SUP500F 10Hz GPS Receiver with embedded antenna. The GPS data is then displayed on a Arducam 1602 16x2 LCD Display so that it can be easily read by the Race Committee.
 
 ## Contents
-* Page 1
+* [Background](https://github.com/werleyst/387midterm/wiki/Background)
 * Page 2
 * Page 3
 
