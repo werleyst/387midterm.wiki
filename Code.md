@@ -8,7 +8,8 @@ You will also need Dexter Industries GPS library. That can be downloaded [here.]
 
     #include "dGPS.h"
 
-Include this code to setup global variables for the LCD and gps peripherals.
+
+Include these next few lines of code to setup global variables for the LCD and gps peripherals.
     float desLat=0;
     float desLon=0;
     dGPS dgps = dGPS();
