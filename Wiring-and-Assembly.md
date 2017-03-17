@@ -1,5 +1,4 @@
-## Set up is simple and is mostly just connecting correct wire.
-
+## Set up is simple and is mostly just connecting correct wires
 1. Solder included pins to LCD Screen
 2. Wire LCD RS pin to digital pin 12
 3. Wire LCD Enable pin to digital pin 11
