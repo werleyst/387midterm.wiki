@@ -5,6 +5,15 @@ Created By Sam Werley
 
 ## Overview
 
-This is a midterm project for ECE387 at Miami University.
+This is a midterm project for ECE-387 at Miami University.
 
-The goal of this project is to build and embedded system to assist the Race Committee of competitive sailboat racing. The full scope of the project will be
+The goal of this project is to build an embedded system to assist the Race Committee of competitive sailboat racing. The system will perform a range of functions all meant to aid a Race Committee in running a race smoothly and successfully. The full scope of the project will be realized in the final project.
+
+For the midterm, the system will display GPS coordinates, useful for setting up a properly sized course, placing course marks/buoys, and navigation. Specifically, the system built interfaces an Adruino Uno micro-controller with a Dexter Industries GPS Shield. The shield contains a SUP500F 10Hz GPS Receiver with embedded antenna. The GPS data is then displayed on a Arducam 1602 16x2 LCD Display so that it can be easily read by the Race Committee.
+
+##Contents
+*Page 1
+*Page 2
+*Page 3
+
+ 
