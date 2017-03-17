@@ -26,4 +26,6 @@ This is a fully functioning GPS shield for the multiple kinds of Arduino control
 ### Arducam 1602 16x2 LCD Display
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41z%2BsfKSnpL._SX385_.jpg)
+
+This Liquid Crystal Display contains the commonly-used HD44780 controller. It can display 2 lines of 16 unique characters. The viewing size is 64.5mm x 16mm. 
  
