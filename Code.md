@@ -10,16 +10,19 @@ You will also need Dexter Industries GPS library. That can be downloaded [here.]
 
 
 Include these next few lines of code to setup global variables for the LCD and gps peripherals.
+
     float desLat=0;
     float desLon=0;
     dGPS dgps = dGPS();
     LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
 These lines are added into the setup method to intialize.
+
     dgps.init();
     lcd.begin(16, 2);
 
 Finally, this code is run in a loop to update the GPS readings and output coordinates to the LCD Screen.
+
     dgps.update(desLat, desLon);
       
     lcd.setCursor(0, 0);
@@ -31,7 +34,8 @@ Finally, this code is run in a loop to update the GPS readings and output coordi
     lcd.print(dgps.Lon(), 6);
 
 Here is the code in its entirety.
-#include "string.h"
+
+  #include "string.h"
   #include "ctype.h"
   #include "SoftwareSerial.h"
   #include "dGPS.h"
