@@ -24,3 +24,5 @@
 ## Here is what the result looks like
 
 ![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213150.jpg)
+
+[Code](https://github.com/werleyst/387midterm/wiki/Code)
