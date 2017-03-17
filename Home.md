@@ -20,5 +20,6 @@ Here is an image of the GPS coordinates being displayed on the LCD Screen.
 * [Materials](https://github.com/werleyst/387midterm/wiki/Materials)
 * [Wiring & Assembly](https://github.com/werleyst/387midterm/wiki/Wiring-and-Assembly)
 * [Code](https://github.com/werleyst/387midterm/wiki/Code)
+* [References](https://github.com/werleyst/387midterm/wiki/References)
 
  
