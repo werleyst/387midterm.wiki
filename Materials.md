@@ -30,6 +30,4 @@ This is a fully functioning GPS shield for the multiple kinds of Arduino control
 This Liquid Crystal Display contains the commonly-used HD44780 controller. It can display 2 lines of 16 unique characters. The viewing size is 64.5mm x 16mm. 
 
 [Wiring & Assembly](https://github.com/werleyst/387midterm/wiki/Wiring)
-
-[Back](https://github.com/werleyst/387midterm/wiki/Background)
  
