@@ -13,7 +13,7 @@ For the midterm, the system will display GPS coordinates, useful for setting up 
 
 ## Contents
 * [Background](https://github.com/werleyst/387midterm/wiki/Background)
-* Page 2
+* [Materials](https://github.com/werleyst/387midterm/wiki/Materials)
 * Page 3
 
  
