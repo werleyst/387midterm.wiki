@@ -1,6 +1,10 @@
 ## Materials
 ### Here are the materials needed for this project.
 
+| Item                        | Quantity | Cost   |
+| --------------------------- | -------- | ------ |
+| Arduino Uno Microcontroller | 1        | $24.95 | 
+
 1. Arduino Uno Microcontroller
 2. Dexter Industries GPS shield with SUP500F GPS chip
 3. Arducam 1602 16x2 LCD Display
