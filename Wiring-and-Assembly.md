@@ -14,8 +14,7 @@
 13. Wire GPS GND pin to GND
 14. Wire GPS pin 10 to pin 10 (RX)
 15. Wire GPS pin 9 to pin 9 (TX)
-16. Connect 6 AA batteries in series to ground and power of wind sensor
-17. Connect data wire of wind sensor to pin A1
+
 
 ## Here is a fritzing schematic of the setup.
 
